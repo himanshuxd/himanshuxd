@@ -1,12 +1,27 @@
-### Hey there! 👋 I'm Himanshu S.
+# Himanshu S.
 
-- 💻 Experienced Machine Learning and Cloud Engineer
-- 📍 Based in Chennai, India
-- 🌱 Passionate about Machine Learning, Automation, MLOps and Cloud Technologies
-- ✍️ I write about tech on [Medium](https://himanshuxd.medium.com/)
-- 🌟 Always exploring new ways to leverage technology
-- 🤝 Let's connect on [LinkedIn](https://linkedin.com/in/himanshuxd)!
+`HXD / IND` ▪ Machine Learning · Systems · Automation
 
-[![Himanshu's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=himanshuxd&theme=radical&layout=compact)](https://github.com/himanshuxd/github-readme-stats)
+I work on machine learning, cloud infrastructure and software engineering,
+with an interest in mathematics, intelligent systems and automation.
 
-*Transforming data into insights and ideas into intelligent, automated solutions!* 🤖
+[Website](https://himanshuxd.github.io/) · [Writing](https://himanshuxd.medium.com/) · [LinkedIn](https://linkedin.com/in/himanshuxd)
+
+---
+
+#### Areas of interest
+
+- Intelligence — Machine Learning, Deep Learning, Generative AI
+- Systems — Python, Cloud Computing, MLOps, Automation
+- Mathematics — Statistics, Optimization, Computational Methods
+
+#### Language distribution
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshuxd&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=b5c5a6&langs_count=6">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshuxd&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=405f4c&langs_count=6" alt="Language distribution">
+</picture>
+
+---
+
+<sub>HXD ▪ Chennai, India</sub>
