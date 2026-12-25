@@ -1,9 +1,12 @@
 # Himanshu S.
 
-`HXD / IND` ▪ Machine Learning · Systems · Automation
+`HXD` ▪ Intelligence · Systems · Engineering
 
-I work on machine learning, cloud infrastructure and software engineering,
-with an interest in mathematics, intelligent systems and automation.
+I work on machine learning, AI systems and software engineering.
+
+Interested in building and running models, inference and training
+infrastructure, multimodal intelligence, automation, and developing
+tools that make complex systems more capable and efficient.
 
 [Website](https://himanshuxd.github.io/) · [Writing](https://himanshuxd.medium.com/) · [LinkedIn](https://linkedin.com/in/himanshuxd)
 
@@ -11,9 +14,10 @@ with an interest in mathematics, intelligent systems and automation.
 
 #### Areas of interest
 
-- Intelligence — Machine Learning, Deep Learning, Generative AI
-- Systems — Python, Cloud Computing, MLOps, Automation
-- Mathematics — Statistics, Optimization, Computational Methods
+- **AI & Models** — LLMs, Multimodal Models, Deep Learning, Generative AI
+- **ML Systems** — Inference, Training, MLOps, Model Deployment, Optimization
+- **Engineering** — Rust, Python, Software Architecture, Performance
+- **Infrastructure** — Cloud Computing, Automation, Local AI, Developer Tools
 
 #### Language distribution
 
